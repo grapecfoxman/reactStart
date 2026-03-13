@@ -1,0 +1,220 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.app-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  min-height: 80vh;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+table th,
+table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+form {
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+h1,
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+form button:hover {
+  background-color: #45a049;
+}
+
+.student-list {
+  margin-top: 20px;
+}
+
+.student-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.student-list th,
+.student-list td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.student-list th {
+  background-color: #6c5ce7;
+  color: white;
+}
+
+.student-list tr:hover {
+  background-color: #f1f3f5;
+}
+
+.student-list button {
+  padding: 6px 12px;
+  background-color: #0984e3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.student-list button:hover {
+  background-color: #74b9ff;
+}
+
+.student-detail {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f1f3f5;
+  border-radius: 12px;
+}
+
+.student-detail p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.student-delete {
+  width: 500px;
+  margin: 40px auto;
+  padding: 40px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background: #fafafa;
+}
+
+.student-delete button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.student-delete button:first-of-type {
+  background-color: #dc3545;
+  color: white;
+}
+
+.student-delete button:first-of-type:hover {
+  background-color: #c82333;
+}
+
+.student-delete button:nth-of-type(2) {
+  background-color: #6c757d;
+  color: white;
+}
+
+.student-delete button:nth-of-type(2):hover {
+  background-color: #5a6268;
+}
+
+.empty-page {
+  text-align: center;
+  padding: 50px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 600px;
+}
+
+.empty-page a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.empty-page a:hover {
+  text-decoration: underline;
+}

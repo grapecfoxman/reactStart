@@ -1,0 +1,36 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Alice",
+            "username": "alice123",
+            "age": 21,
+            "height": 160,
+            "joinDate": "2020-01-01T09:30:00"
+        },
+        {
+            "id": 2,
+            "name": "Bob",
+            "username": "bob123",
+            "age": 22,
+            "height": 170,
+            "joinDate": "2019-03-15T14:15:20"
+        },
+        {
+            "id": 3,
+            "name": "Charlie",
+            "username": "charlie123",
+            "age": 23,
+            "height": 180,
+            "joinDate": "2018-05-10T11:45:30"
+        },
+        {
+            "id": 4,
+            "name": "Dave",
+            "username": "dave123",
+            "age": 24,
+            "height": 175,
+            "joinDate": "2017-07-20T16:20:15"
+        }
+    ]
+}

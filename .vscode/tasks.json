@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install and Start React App",
+			"type": "shell",
+			"command": "cd \"c:\\Users\\법학원3\\Desktop\\react\\old\\ch03_studentRest copy\" && npm install && npm start",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
